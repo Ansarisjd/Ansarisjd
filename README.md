@@ -1,8 +1,7 @@
 # Hi, I'm Sajid Ansari 👋
 
 ## About Me
-- Software Test Engineer
-- Learning DevOps Engineering
+- DevOps Engineer
 - Skilled in Java, Selenium, SQL, TestNG, BDD, API, JMeter
 - Learning AWS, Azure, GCP, Linux, Bash Scripting, Terraform, Docker, Kubernetes, Ansible, Generative AI, Agentic AI
 
